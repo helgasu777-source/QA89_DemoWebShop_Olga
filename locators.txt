@@ -1,0 +1,33 @@
+# Локаторы для сценария входа (Login) и страницы регистрации (RegistrationPage)— demowebshop
+
+URL: https://demowebshop.tricentis.com/
+
+# Локаторы для сценария входа (Login) — demowebshop
+
+Элемент |	Способ поиска	| Значение локатора
+Ссылка Log in в шапке	 |By.CSS_SELECTOR	| "a.ico-login"
+Поле Email|	By.ID	|"Email"
+Поле Password|	By.ID |	"Password"
+Чекбокс Remember me? (опционально) |	By.ID |	"RememberMe"
+Кнопка Log in (отправка формы) |	By.CSS_SELECTOR	 | "input.login-button"
+Ссылка Log out в шапке (после входа)  |	By.CSS_SELECTOR	| "a.ico-logout"
+Email пользователя в шапке (доп. проверка) |	By.CSS_SELECTOR	| "div.header-links a.account"
+
+
+
+# Локаторы для страницы регистрации (RegistrationPage)
+
+Элемент |	Способ поиска |	Значение локатора
+Ссылка Register в шапке |	By.CSS_SELECTOR	| "a.ico-register"
+Радиокнопка Male |	By.ID |	"gender-male"
+Радиокнопка Female	| By.ID |	"gender-female"
+Поле First name	| By.ID |	"FirstName"
+Поле Last name |	By.ID	| "LastName"
+Поле Email |	By.ID	| "Email"
+Поле Password	| By.ID |	"Password"
+Поле Confirm password |	By.ID |	"ConfirmPassword"
+Кнопка Register (отправка формы) |	By.ID |	"register-button"
+Сообщение об успешной регистрации	| By.CSS_SELECTOR |	"div.result"
+Кнопка Continue после регистрации |	By.CSS_SELECTOR |	"input.register-continue-button"
+
+
