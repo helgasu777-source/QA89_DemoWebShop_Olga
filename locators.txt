@@ -31,3 +31,17 @@ Email пользователя в шапке (доп. проверка) |	By.CSS
 Кнопка Continue после регистрации |	By.CSS_SELECTOR |	"input.register-continue-button"
 
 
+# Локаторы товара (для выполнения удаления товара)
+
+ LAPTOP_ADD_TO_CART_BTN = (By.XPATH, "//h2[@class='product-title']/a[text()='14.1-inch Laptop']/ancestor::div[@class='details']//input[@value='Add to cart']")
+ SUCCESS_NOTIFICATION = (By.CSS_SELECTOR, "#bar-notification.success")
+ CART_LINK = (By.CSS_SELECTOR, "li#topcartlink a.ico-cart")
+
+
+ # зеленое уведомления справа, где есть кнопка закрытия (крестик) с локатором span.close
+
+Текст сообщения By.CSS_SELECTOR, "#bar-notification.success"
+Кнопка Закрыть By.CSS_SELECTOR, "#bar-notification span.close"
+Ссылка By.CSS_SELECTOR, "li#topcartlink a.ico-cart")
+
+
