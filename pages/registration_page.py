@@ -1,6 +1,7 @@
 from selenium.webdriver.common.by import By
 from pages.base_page import BasePage
 
+#  форма регистрации
 class RegistrationPage(BasePage):
     REGISTER_LINK = (By.CSS_SELECTOR, "a.ico-register")
     GENDER_MALE = (By.ID, "gender-male")

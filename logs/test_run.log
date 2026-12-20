@@ -1,0 +1,821 @@
+2026-12-19 16:29:08 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-19 16:29:12 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-19 16:29:16 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-19 16:29:16 | INFO     | MainPage | Клик по элементу: ('xpath', "//h2[@class='product-title']/a[text()='14.1-inch Laptop']/ancestor::div[@class='details']//input[@value='Add to cart']")
+2026-12-19 16:29:16 | INFO     | EventListener | Поиск элемента: (xpath, '//h2[@class='product-title']/a[text()='14.1-inch Laptop']/ancestor::div[@class='details']//input[@value='Add to cart']')
+2026-12-19 16:29:16 | INFO     | EventListener | Элемент найден: (xpath, '//h2[@class='product-title']/a[text()='14.1-inch Laptop']/ancestor::div[@class='details']//input[@value='Add to cart']')
+2026-12-19 16:29:16 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-19 16:29:16 | INFO     | EventListener | Клик выполнен успешно
+2026-12-19 16:29:16 | INFO     | MainPage | Проверка видимости элемента: ('css selector', '#bar-notification.success')
+2026-12-19 16:29:16 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-19 16:29:17 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-19 16:29:17 | INFO     | MainPage | Клик по элементу: ('css selector', '#bar-notification span.close')
+2026-12-19 16:29:17 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification span.close')
+2026-12-19 16:29:17 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification span.close')
+2026-12-19 16:29:17 | INFO     | EventListener | Клик по элементу: <span>
+2026-12-19 16:29:17 | INFO     | EventListener | Клик выполнен успешно
+2026-12-19 16:29:17 | INFO     | MainPage | Ожидание скрытия/исчезновения элемента: ('css selector', '#bar-notification.success')
+2026-12-19 16:29:17 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-19 16:29:17 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-19 16:29:17 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-19 16:29:17 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-19 16:29:18 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-19 16:29:18 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-19 16:29:18 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-19 16:29:18 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-19 16:29:18 | INFO     | MainPage | Клик по элементу: ('css selector', 'li#topcartlink a.ico-cart')
+2026-12-19 16:29:18 | INFO     | EventListener | Поиск элемента: (css selector, 'li#topcartlink a.ico-cart')
+2026-12-19 16:29:18 | INFO     | EventListener | Элемент найден: (css selector, 'li#topcartlink a.ico-cart')
+2026-12-19 16:29:18 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-19 16:29:19 | INFO     | EventListener | Клик выполнен успешно
+2026-12-19 16:29:19 | INFO     | CartPage | Проверка видимости элемента: ('xpath', "//td[@class='product']/a[text()='14.1-inch Laptop']")
+2026-12-19 16:29:19 | INFO     | EventListener | Поиск элемента: (xpath, '//td[@class='product']/a[text()='14.1-inch Laptop']')
+2026-12-19 16:29:19 | INFO     | EventListener | Элемент найден: (xpath, '//td[@class='product']/a[text()='14.1-inch Laptop']')
+2026-12-19 16:29:19 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-19 16:29:21 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-19 16:29:22 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-19 16:29:24 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-19 16:29:24 | INFO     | MainPage | Клик по элементу: ('xpath', "//h2[@class='product-title']/a[text()='14.1-inch Laptop']/ancestor::div[@class='details']//input[@value='Add to cart']")
+2026-12-19 16:29:24 | INFO     | EventListener | Поиск элемента: (xpath, '//h2[@class='product-title']/a[text()='14.1-inch Laptop']/ancestor::div[@class='details']//input[@value='Add to cart']')
+2026-12-19 16:29:24 | INFO     | EventListener | Элемент найден: (xpath, '//h2[@class='product-title']/a[text()='14.1-inch Laptop']/ancestor::div[@class='details']//input[@value='Add to cart']')
+2026-12-19 16:29:24 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-19 16:29:24 | INFO     | EventListener | Клик выполнен успешно
+2026-12-19 16:29:24 | INFO     | MainPage | Проверка видимости элемента: ('css selector', '#bar-notification.success')
+2026-12-19 16:29:24 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-19 16:29:25 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-19 16:29:25 | INFO     | MainPage | Клик по элементу: ('css selector', '#bar-notification span.close')
+2026-12-19 16:29:25 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification span.close')
+2026-12-19 16:29:25 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification span.close')
+2026-12-19 16:29:25 | INFO     | EventListener | Клик по элементу: <span>
+2026-12-19 16:29:25 | INFO     | EventListener | Клик выполнен успешно
+2026-12-19 16:29:25 | INFO     | MainPage | Ожидание скрытия/исчезновения элемента: ('css selector', '#bar-notification.success')
+2026-12-19 16:29:25 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-19 16:29:25 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-19 16:29:25 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-19 16:29:25 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-19 16:29:26 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-19 16:29:26 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-19 16:29:26 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-19 16:29:26 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-19 16:29:26 | INFO     | MainPage | Клик по элементу: ('css selector', 'li#topcartlink a.ico-cart')
+2026-12-19 16:29:26 | INFO     | EventListener | Поиск элемента: (css selector, 'li#topcartlink a.ico-cart')
+2026-12-19 16:29:26 | INFO     | EventListener | Элемент найден: (css selector, 'li#topcartlink a.ico-cart')
+2026-12-19 16:29:26 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-19 16:29:27 | INFO     | EventListener | Клик выполнен успешно
+2026-12-19 16:29:27 | INFO     | CartPage | Проверка видимости элемента: ('xpath', "//td[@class='product']/a[text()='14.1-inch Laptop']")
+2026-12-19 16:29:27 | INFO     | EventListener | Поиск элемента: (xpath, '//td[@class='product']/a[text()='14.1-inch Laptop']')
+2026-12-19 16:29:27 | INFO     | EventListener | Элемент найден: (xpath, '//td[@class='product']/a[text()='14.1-inch Laptop']')
+2026-12-19 16:29:27 | INFO     | CartPage | Клик по элементу: ('xpath', "//td[@class='product']/a[text()='14.1-inch Laptop']/ancestor::tr//input[@name='removefromcart']")
+2026-12-19 16:29:27 | INFO     | EventListener | Поиск элемента: (xpath, '//td[@class='product']/a[text()='14.1-inch Laptop']/ancestor::tr//input[@name='removefromcart']')
+2026-12-19 16:29:27 | INFO     | EventListener | Элемент найден: (xpath, '//td[@class='product']/a[text()='14.1-inch Laptop']/ancestor::tr//input[@name='removefromcart']')
+2026-12-19 16:29:27 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-19 16:29:27 | INFO     | EventListener | Клик выполнен успешно
+2026-12-19 16:29:27 | INFO     | CartPage | Клик по элементу: ('css selector', "input[name='updatecart']")
+2026-12-19 16:29:27 | INFO     | EventListener | Поиск элемента: (css selector, 'input[name='updatecart']')
+2026-12-19 16:29:27 | INFO     | EventListener | Элемент найден: (css selector, 'input[name='updatecart']')
+2026-12-19 16:29:27 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-19 16:29:27 | INFO     | EventListener | Клик выполнен успешно
+2026-12-19 16:29:27 | INFO     | CartPage | Ожидание скрытия/исчезновения элемента: ('xpath', "//td[@class='product']/a[text()='14.1-inch Laptop']")
+2026-12-19 16:29:27 | INFO     | EventListener | Поиск элемента: (xpath, '//td[@class='product']/a[text()='14.1-inch Laptop']')
+2026-12-19 16:29:37 | ERROR    | EventListener | Исключение WebDriver: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[@class='product']/a[text()='14.1-inch Laptop']"}
+  (Session info: chrome=159.0.8154.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff720d8e485]
+	(No symbol) [0x7ff720c8de40]
+	(No symbol) [0x7ff720b2156d]
+	(No symbol) [0x7ff72137acd1]
+	(No symbol) [0x7ff72137af2c]
+	(No symbol) [0x7ff7213a7017]
+	(No symbol) [0x7ff720b55941]
+	(No symbol) [0x7ff720b3a7eb]
+	(No symbol) [0x7ff720b3bb33]
+	(No symbol) [0x7ff721256a3f]
+	(No symbol) [0x7ff7212772f7]
+	(No symbol) [0x7ff72126b288]
+	(No symbol) [0x7ff720eb3a2e]
+	(No symbol) [0x7ff720c9e1a3]
+	(No symbol) [0x7ff720c98bd4]
+	(No symbol) [0x7ff720c98d5e]
+	(No symbol) [0x7ff720c80eec]
+	(No symbol) [0x7ffce06fdda7]
+	(No symbol) [0x7ffce0e59c6c]
+
+2026-12-19 16:29:37 | INFO     | EventListener | Поиск элемента: (css selector, 'div.order-summary-content')
+2026-12-19 16:29:37 | INFO     | EventListener | Элемент найден: (css selector, 'div.order-summary-content')
+2026-12-19 16:29:37 | INFO     | CartPage | Получен текст 'Your Shopping Cart is empty!' из элемента: ('css selector', 'div.order-summary-content')
+2026-12-19 16:29:37 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-19 16:29:39 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-19 16:29:41 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-19 16:29:42 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-19 16:29:42 | INFO     | tests.test_login | Запуск позитивного теста авторизации
+2026-12-19 16:29:42 | INFO     | LoginPage | Клик по элементу: ('css selector', 'a.ico-login')
+2026-12-19 16:29:42 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-login')
+2026-12-19 16:29:42 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-login')
+2026-12-19 16:29:42 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-19 16:29:43 | INFO     | EventListener | Клик выполнен успешно
+2026-12-19 16:29:43 | INFO     | LoginPage | Ввод текста 'student2@gmail.com' в поле: ('id', 'Email')
+2026-12-19 16:29:43 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-19 16:29:43 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-19 16:29:43 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-19 16:29:43 | INFO     | EventListener | Значение в поле изменено
+2026-12-19 16:29:43 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-19 16:29:43 | INFO     | EventListener | Значение в поле изменено
+2026-12-19 16:29:43 | INFO     | LoginPage | Ввод текста 'Q1w2e3r4t5*' в поле: ('id', 'Password')
+2026-12-19 16:29:43 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-19 16:29:43 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-19 16:29:43 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-19 16:29:43 | INFO     | EventListener | Значение в поле изменено
+2026-12-19 16:29:43 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-19 16:29:43 | INFO     | EventListener | Значение в поле изменено
+2026-12-19 16:29:43 | INFO     | LoginPage | Клик по элементу: ('css selector', 'input.login-button')
+2026-12-19 16:29:43 | INFO     | EventListener | Поиск элемента: (css selector, 'input.login-button')
+2026-12-19 16:29:43 | INFO     | EventListener | Элемент найден: (css selector, 'input.login-button')
+2026-12-19 16:29:43 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-19 16:29:43 | INFO     | EventListener | Клик выполнен успешно
+2026-12-19 16:29:43 | INFO     | LoginPage | Проверка видимости элемента: ('css selector', 'a.ico-logout')
+2026-12-19 16:29:43 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-logout')
+2026-12-19 16:29:43 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-logout')
+2026-12-19 16:29:43 | INFO     | EventListener | Поиск элемента: (css selector, 'div.header-links a.account')
+2026-12-19 16:29:43 | INFO     | EventListener | Элемент найден: (css selector, 'div.header-links a.account')
+2026-12-19 16:29:43 | INFO     | LoginPage | Получен текст 'student2@gmail.com' из элемента: ('css selector', 'div.header-links a.account')
+2026-12-19 16:29:43 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-19 16:29:46 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-19 16:29:47 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-19 16:29:49 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-19 16:29:49 | INFO     | tests.test_login | Запуск заведомо ложного теста
+2026-12-19 16:29:49 | ERROR    | Conftest | Тест 'test_intentional_failure_for_screenshot' УПАЛ! Скриншот сохранен: C:\Users\Admin\PycharmProjects\PythonProject\QA89_DemoWebShop_Olga\screenshots\test_intentional_failure_for_screenshot_2026-12-19_16-29-49.png
+2026-12-19 16:29:49 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-19 16:29:51 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-19 16:29:52 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-19 16:29:54 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-19 16:29:54 | INFO     | RegistrationPage | Клик по элементу: ('css selector', 'a.ico-register')
+2026-12-19 16:29:54 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-register')
+2026-12-19 16:29:54 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-register')
+2026-12-19 16:29:54 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-19 16:29:54 | INFO     | EventListener | Клик выполнен успешно
+2026-12-19 16:29:54 | INFO     | RegistrationPage | Клик по элементу: ('id', 'gender-female')
+2026-12-19 16:29:54 | INFO     | EventListener | Поиск элемента: (id, 'gender-female')
+2026-12-19 16:29:54 | INFO     | EventListener | Элемент найден: (id, 'gender-female')
+2026-12-19 16:29:54 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-19 16:29:54 | INFO     | EventListener | Клик выполнен успешно
+2026-12-19 16:29:54 | INFO     | RegistrationPage | Ввод текста 'Brandon' в поле: ('id', 'FirstName')
+2026-12-19 16:29:54 | INFO     | EventListener | Поиск элемента: (id, 'FirstName')
+2026-12-19 16:29:54 | INFO     | EventListener | Элемент найден: (id, 'FirstName')
+2026-12-19 16:29:54 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-19 16:29:54 | INFO     | EventListener | Значение в поле изменено
+2026-12-19 16:29:54 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-19 16:29:54 | INFO     | EventListener | Значение в поле изменено
+2026-12-19 16:29:54 | INFO     | RegistrationPage | Ввод текста 'Peterson' в поле: ('id', 'LastName')
+2026-12-19 16:29:54 | INFO     | EventListener | Поиск элемента: (id, 'LastName')
+2026-12-19 16:29:54 | INFO     | EventListener | Элемент найден: (id, 'LastName')
+2026-12-19 16:29:54 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-19 16:29:54 | INFO     | EventListener | Значение в поле изменено
+2026-12-19 16:29:54 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-19 16:29:54 | INFO     | EventListener | Значение в поле изменено
+2026-12-19 16:29:54 | INFO     | RegistrationPage | Ввод текста 'jeanettecervantes@example.org' в поле: ('id', 'Email')
+2026-12-19 16:29:54 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-19 16:29:54 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-19 16:29:54 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-19 16:29:54 | INFO     | EventListener | Значение в поле изменено
+2026-12-19 16:29:54 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-19 16:29:54 | INFO     | EventListener | Значение в поле изменено
+2026-12-19 16:29:54 | INFO     | RegistrationPage | Ввод текста 'Password123!' в поле: ('id', 'Password')
+2026-12-19 16:29:54 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-19 16:29:54 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-19 16:29:54 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-19 16:29:54 | INFO     | EventListener | Значение в поле изменено
+2026-12-19 16:29:54 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-19 16:29:54 | INFO     | EventListener | Значение в поле изменено
+2026-12-19 16:29:54 | INFO     | RegistrationPage | Ввод текста 'Password123!' в поле: ('id', 'ConfirmPassword')
+2026-12-19 16:29:54 | INFO     | EventListener | Поиск элемента: (id, 'ConfirmPassword')
+2026-12-19 16:29:54 | INFO     | EventListener | Элемент найден: (id, 'ConfirmPassword')
+2026-12-19 16:29:54 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-19 16:29:54 | INFO     | EventListener | Значение в поле изменено
+2026-12-19 16:29:55 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-19 16:29:55 | INFO     | EventListener | Значение в поле изменено
+2026-12-19 16:29:55 | INFO     | RegistrationPage | Клик по элементу: ('id', 'register-button')
+2026-12-19 16:29:55 | INFO     | EventListener | Поиск элемента: (id, 'register-button')
+2026-12-19 16:29:55 | INFO     | EventListener | Элемент найден: (id, 'register-button')
+2026-12-19 16:29:55 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-19 16:29:56 | INFO     | EventListener | Клик выполнен успешно
+2026-12-19 16:29:56 | INFO     | EventListener | Поиск элемента: (css selector, 'div.result')
+2026-12-19 16:29:56 | INFO     | EventListener | Элемент найден: (css selector, 'div.result')
+2026-12-19 16:29:56 | INFO     | RegistrationPage | Получен текст 'Your registration completed' из элемента: ('css selector', 'div.result')
+2026-12-19 16:29:56 | INFO     | RegistrationPage | Клик по элементу: ('css selector', 'input.register-continue-button')
+2026-12-19 16:29:56 | INFO     | EventListener | Поиск элемента: (css selector, 'input.register-continue-button')
+2026-12-19 16:29:56 | INFO     | EventListener | Элемент найден: (css selector, 'input.register-continue-button')
+2026-12-19 16:29:56 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-19 16:29:56 | INFO     | EventListener | Клик выполнен успешно
+2026-12-19 16:29:56 | INFO     | RegistrationPage | Проверка видимости элемента: ('css selector', 'a.ico-logout')
+2026-12-19 16:29:56 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-logout')
+2026-12-19 16:29:56 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-logout')
+2026-12-19 16:29:56 | INFO     | EventListener | Поиск элемента: (css selector, 'div.header-links a.account')
+2026-12-19 16:29:56 | INFO     | EventListener | Элемент найден: (css selector, 'div.header-links a.account')
+2026-12-19 16:29:56 | INFO     | RegistrationPage | Получен текст 'jeanettecervantes@example.org' из элемента: ('css selector', 'div.header-links a.account')
+2026-12-19 16:29:56 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:35:47 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:35:51 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:35:53 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:35:53 | INFO     | tests.test_login | Запуск теста авторизации с несуществующим email
+2026-12-20 01:35:53 | INFO     | LoginPage | Клик по элементу: ('css selector', 'a.ico-login')
+2026-12-20 01:35:53 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-login')
+2026-12-20 01:35:53 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-login')
+2026-12-20 01:35:53 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:35:53 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:35:53 | INFO     | LoginPage | Ввод текста 'johnsdustin@example.com' в поле: ('id', 'Email')
+2026-12-20 01:35:53 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-20 01:35:53 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-20 01:35:53 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:35:53 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:35:53 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:35:53 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:35:53 | INFO     | LoginPage | Ввод текста 'WrongPassword123!' в поле: ('id', 'Password')
+2026-12-20 01:35:53 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-20 01:35:53 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-20 01:35:53 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:35:53 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:35:53 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:35:53 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:35:53 | INFO     | LoginPage | Клик по элементу: ('css selector', 'input.login-button')
+2026-12-20 01:35:53 | INFO     | EventListener | Поиск элемента: (css selector, 'input.login-button')
+2026-12-20 01:35:53 | INFO     | EventListener | Элемент найден: (css selector, 'input.login-button')
+2026-12-20 01:35:53 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:35:53 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:35:53 | INFO     | EventListener | Поиск элемента: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:35:54 | INFO     | EventListener | Элемент найден: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:35:54 | INFO     | LoginPage | Получен текст 'Login was unsuccessful. Please correct the errors and try again.
+No customer account found' из элемента: ('css selector', 'div.validation-summary-errors')
+2026-12-20 01:35:54 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:35:56 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:35:57 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:35:58 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:35:58 | INFO     | tests.test_login | Запуск теста авторизации с неверным паролем для student33@gmail.com
+2026-12-20 01:35:58 | INFO     | LoginPage | Клик по элементу: ('css selector', 'a.ico-login')
+2026-12-20 01:35:58 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-login')
+2026-12-20 01:35:58 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-login')
+2026-12-20 01:35:58 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:35:59 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:35:59 | INFO     | LoginPage | Ввод текста 'student33@gmail.com' в поле: ('id', 'Email')
+2026-12-20 01:35:59 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-20 01:35:59 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-20 01:35:59 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:35:59 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:35:59 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:35:59 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:35:59 | INFO     | LoginPage | Ввод текста 'WrongPassword123!' в поле: ('id', 'Password')
+2026-12-20 01:35:59 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-20 01:35:59 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-20 01:35:59 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:35:59 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:35:59 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:35:59 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:35:59 | INFO     | LoginPage | Клик по элементу: ('css selector', 'input.login-button')
+2026-12-20 01:35:59 | INFO     | EventListener | Поиск элемента: (css selector, 'input.login-button')
+2026-12-20 01:35:59 | INFO     | EventListener | Элемент найден: (css selector, 'input.login-button')
+2026-12-20 01:35:59 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:35:59 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:35:59 | INFO     | EventListener | Поиск элемента: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:35:59 | INFO     | EventListener | Элемент найден: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:35:59 | INFO     | LoginPage | Получен текст 'Login was unsuccessful. Please correct the errors and try again.
+The credentials provided are incorrect' из элемента: ('css selector', 'div.validation-summary-errors')
+2026-12-20 01:35:59 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:36:01 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:36:02 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:36:04 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:36:04 | INFO     | tests.test_login | Запуск позитивного теста авторизации
+2026-12-20 01:36:04 | INFO     | LoginPage | Клик по элементу: ('css selector', 'a.ico-login')
+2026-12-20 01:36:04 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-login')
+2026-12-20 01:36:04 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-login')
+2026-12-20 01:36:04 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:36:04 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:36:04 | INFO     | LoginPage | Ввод текста 'student2@gmail.com' в поле: ('id', 'Email')
+2026-12-20 01:36:04 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-20 01:36:04 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-20 01:36:04 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:36:04 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:36:04 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:36:04 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:36:04 | INFO     | LoginPage | Ввод текста 'Q1w2e3r4t5*' в поле: ('id', 'Password')
+2026-12-20 01:36:04 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-20 01:36:04 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-20 01:36:04 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:36:04 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:36:04 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:36:04 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:36:04 | INFO     | LoginPage | Клик по элементу: ('css selector', 'input.login-button')
+2026-12-20 01:36:04 | INFO     | EventListener | Поиск элемента: (css selector, 'input.login-button')
+2026-12-20 01:36:04 | INFO     | EventListener | Элемент найден: (css selector, 'input.login-button')
+2026-12-20 01:36:04 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:36:04 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:36:04 | INFO     | LoginPage | Проверка видимости элемента: ('css selector', 'a.ico-logout')
+2026-12-20 01:36:04 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-logout')
+2026-12-20 01:36:05 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-logout')
+2026-12-20 01:36:05 | INFO     | EventListener | Поиск элемента: (css selector, 'div.header-links a.account')
+2026-12-20 01:36:05 | INFO     | EventListener | Элемент найден: (css selector, 'div.header-links a.account')
+2026-12-20 01:36:05 | INFO     | LoginPage | Получен текст 'student2@gmail.com' из элемента: ('css selector', 'div.header-links a.account')
+2026-12-20 01:36:05 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:36:07 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:36:08 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:36:09 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:36:09 | INFO     | tests.test_login | Запуск ложного теста
+2026-12-20 01:36:10 | ERROR    | Conftest | Тест 'test_intentional_failure_for_screenshot' FAILED!!! Скриншот сохранен: C:\Users\Admin\PycharmProjects\PythonProject\QA89_DemoWebShop_Olga\screenshots\test_intentional_failure_for_screenshot_2026-12-20_01-36-10.png
+2026-12-20 01:36:10 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:36:49 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:36:49 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:36:51 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:36:51 | INFO     | tests.test_login | Запуск теста авторизации с несуществующим email
+2026-12-20 01:36:51 | INFO     | LoginPage | Клик по элементу: ('css selector', 'a.ico-login')
+2026-12-20 01:36:51 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-login')
+2026-12-20 01:36:51 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-login')
+2026-12-20 01:36:51 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:36:51 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:36:51 | INFO     | LoginPage | Ввод текста 'eric92@example.com' в поле: ('id', 'Email')
+2026-12-20 01:36:51 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-20 01:36:51 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-20 01:36:51 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:36:51 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:36:51 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:36:51 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:36:51 | INFO     | LoginPage | Ввод текста 'WrongPassword123!' в поле: ('id', 'Password')
+2026-12-20 01:36:51 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-20 01:36:51 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-20 01:36:52 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:36:52 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:36:52 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:36:52 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:36:52 | INFO     | LoginPage | Клик по элементу: ('css selector', 'input.login-button')
+2026-12-20 01:36:52 | INFO     | EventListener | Поиск элемента: (css selector, 'input.login-button')
+2026-12-20 01:36:52 | INFO     | EventListener | Элемент найден: (css selector, 'input.login-button')
+2026-12-20 01:36:52 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:36:52 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:36:52 | INFO     | EventListener | Поиск элемента: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:36:52 | INFO     | EventListener | Элемент найден: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:36:52 | INFO     | LoginPage | Получен текст 'Login was unsuccessful. Please correct the errors and try again.
+No customer account found' из элемента: ('css selector', 'div.validation-summary-errors')
+2026-12-20 01:36:52 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:36:54 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:36:55 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:36:57 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:36:57 | INFO     | tests.test_login | Запуск теста авторизации с неверным паролем для student3300@gmail.com
+2026-12-20 01:36:57 | INFO     | LoginPage | Клик по элементу: ('css selector', 'a.ico-login')
+2026-12-20 01:36:57 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-login')
+2026-12-20 01:36:57 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-login')
+2026-12-20 01:36:57 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:36:57 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:36:57 | INFO     | LoginPage | Ввод текста 'student33@gmail.com' в поле: ('id', 'Email')
+2026-12-20 01:36:57 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-20 01:36:57 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-20 01:36:57 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:36:57 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:36:57 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:36:57 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:36:57 | INFO     | LoginPage | Ввод текста 'WrongPassword123!' в поле: ('id', 'Password')
+2026-12-20 01:36:57 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-20 01:36:57 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-20 01:36:57 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:36:57 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:36:57 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:36:57 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:36:57 | INFO     | LoginPage | Клик по элементу: ('css selector', 'input.login-button')
+2026-12-20 01:36:57 | INFO     | EventListener | Поиск элемента: (css selector, 'input.login-button')
+2026-12-20 01:36:57 | INFO     | EventListener | Элемент найден: (css selector, 'input.login-button')
+2026-12-20 01:36:57 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:36:58 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:36:58 | INFO     | EventListener | Поиск элемента: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:36:58 | INFO     | EventListener | Элемент найден: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:36:58 | INFO     | LoginPage | Получен текст 'Login was unsuccessful. Please correct the errors and try again.
+The credentials provided are incorrect' из элемента: ('css selector', 'div.validation-summary-errors')
+2026-12-20 01:36:58 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:37:00 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:37:01 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:37:02 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:37:02 | INFO     | tests.test_login | Запуск позитивного теста авторизации
+2026-12-20 01:37:02 | INFO     | LoginPage | Клик по элементу: ('css selector', 'a.ico-login')
+2026-12-20 01:37:02 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-login')
+2026-12-20 01:37:02 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-login')
+2026-12-20 01:37:02 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:37:03 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:37:03 | INFO     | LoginPage | Ввод текста 'student2@gmail.com' в поле: ('id', 'Email')
+2026-12-20 01:37:03 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-20 01:37:03 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-20 01:37:03 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:37:03 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:37:03 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:37:03 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:37:03 | INFO     | LoginPage | Ввод текста 'Q1w2e3r4t5*' в поле: ('id', 'Password')
+2026-12-20 01:37:03 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-20 01:37:03 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-20 01:37:03 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:37:03 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:37:03 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:37:03 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:37:03 | INFO     | LoginPage | Клик по элементу: ('css selector', 'input.login-button')
+2026-12-20 01:37:03 | INFO     | EventListener | Поиск элемента: (css selector, 'input.login-button')
+2026-12-20 01:37:03 | INFO     | EventListener | Элемент найден: (css selector, 'input.login-button')
+2026-12-20 01:37:03 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:37:03 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:37:03 | INFO     | LoginPage | Проверка видимости элемента: ('css selector', 'a.ico-logout')
+2026-12-20 01:37:03 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-logout')
+2026-12-20 01:37:04 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-logout')
+2026-12-20 01:37:04 | INFO     | EventListener | Поиск элемента: (css selector, 'div.header-links a.account')
+2026-12-20 01:37:04 | INFO     | EventListener | Элемент найден: (css selector, 'div.header-links a.account')
+2026-12-20 01:37:04 | INFO     | LoginPage | Получен текст 'student2@gmail.com' из элемента: ('css selector', 'div.header-links a.account')
+2026-12-20 01:37:04 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:37:06 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:37:07 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:37:08 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:37:08 | INFO     | tests.test_login | Запуск ложного теста
+2026-12-20 01:37:08 | ERROR    | Conftest | Тест 'test_intentional_failure_for_screenshot' FAILED!!! Скриншот сохранен: C:\Users\Admin\PycharmProjects\PythonProject\QA89_DemoWebShop_Olga\screenshots\test_intentional_failure_for_screenshot_2026-12-20_01-37-08.png
+2026-12-20 01:37:08 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:37:59 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:38:00 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:38:01 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:38:01 | INFO     | tests.test_login | Запуск теста авторизации с несуществующим email
+2026-12-20 01:38:01 | INFO     | LoginPage | Клик по элементу: ('css selector', 'a.ico-login')
+2026-12-20 01:38:01 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-login')
+2026-12-20 01:38:01 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-login')
+2026-12-20 01:38:01 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:38:02 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:38:02 | INFO     | LoginPage | Ввод текста 'melinda41@example.net' в поле: ('id', 'Email')
+2026-12-20 01:38:02 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-20 01:38:02 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-20 01:38:02 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:38:02 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:38:02 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:38:02 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:38:02 | INFO     | LoginPage | Ввод текста 'WrongPassword123!' в поле: ('id', 'Password')
+2026-12-20 01:38:02 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-20 01:38:02 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-20 01:38:02 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:38:02 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:38:02 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:38:02 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:38:02 | INFO     | LoginPage | Клик по элементу: ('css selector', 'input.login-button')
+2026-12-20 01:38:02 | INFO     | EventListener | Поиск элемента: (css selector, 'input.login-button')
+2026-12-20 01:38:02 | INFO     | EventListener | Элемент найден: (css selector, 'input.login-button')
+2026-12-20 01:38:02 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:38:02 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:38:02 | INFO     | EventListener | Поиск элемента: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:38:02 | INFO     | EventListener | Элемент найден: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:38:02 | INFO     | LoginPage | Получен текст 'Login was unsuccessful. Please correct the errors and try again.
+No customer account found' из элемента: ('css selector', 'div.validation-summary-errors')
+2026-12-20 01:38:02 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:38:05 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:38:06 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:38:07 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:38:07 | INFO     | tests.test_login | Запуск теста авторизации с неверным паролем для student33@gmail.com
+2026-12-20 01:38:07 | INFO     | LoginPage | Клик по элементу: ('css selector', 'a.ico-login')
+2026-12-20 01:38:07 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-login')
+2026-12-20 01:38:07 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-login')
+2026-12-20 01:38:07 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:38:07 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:38:07 | INFO     | LoginPage | Ввод текста 'student3300@gmail.com' в поле: ('id', 'Email')
+2026-12-20 01:38:07 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-20 01:38:07 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-20 01:38:07 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:38:07 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:38:07 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:38:07 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:38:07 | INFO     | LoginPage | Ввод текста 'WrongPassword123!' в поле: ('id', 'Password')
+2026-12-20 01:38:07 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-20 01:38:07 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-20 01:38:07 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:38:07 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:38:07 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:38:08 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:38:08 | INFO     | LoginPage | Клик по элементу: ('css selector', 'input.login-button')
+2026-12-20 01:38:08 | INFO     | EventListener | Поиск элемента: (css selector, 'input.login-button')
+2026-12-20 01:38:08 | INFO     | EventListener | Элемент найден: (css selector, 'input.login-button')
+2026-12-20 01:38:08 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:38:08 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:38:08 | INFO     | EventListener | Поиск элемента: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:38:08 | INFO     | EventListener | Элемент найден: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:38:08 | INFO     | LoginPage | Получен текст 'Login was unsuccessful. Please correct the errors and try again.
+No customer account found' из элемента: ('css selector', 'div.validation-summary-errors')
+2026-12-20 01:38:08 | ERROR    | Conftest | Тест 'test_login_with_wrong_password' FAILED!!! Скриншот сохранен: C:\Users\Admin\PycharmProjects\PythonProject\QA89_DemoWebShop_Olga\screenshots\test_login_with_wrong_password_2026-12-20_01-38-08.png
+2026-12-20 01:38:08 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:38:10 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:38:11 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:38:13 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:38:13 | INFO     | tests.test_login | Запуск позитивного теста авторизации
+2026-12-20 01:38:13 | INFO     | LoginPage | Клик по элементу: ('css selector', 'a.ico-login')
+2026-12-20 01:38:13 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-login')
+2026-12-20 01:38:13 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-login')
+2026-12-20 01:38:13 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:38:13 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:38:13 | INFO     | LoginPage | Ввод текста 'student2@gmail.com' в поле: ('id', 'Email')
+2026-12-20 01:38:13 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-20 01:38:13 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-20 01:38:13 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:38:13 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:38:13 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:38:13 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:38:13 | INFO     | LoginPage | Ввод текста 'Q1w2e3r4t5*' в поле: ('id', 'Password')
+2026-12-20 01:38:13 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-20 01:38:13 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-20 01:38:13 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:38:13 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:38:13 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:38:13 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:38:13 | INFO     | LoginPage | Клик по элементу: ('css selector', 'input.login-button')
+2026-12-20 01:38:13 | INFO     | EventListener | Поиск элемента: (css selector, 'input.login-button')
+2026-12-20 01:38:13 | INFO     | EventListener | Элемент найден: (css selector, 'input.login-button')
+2026-12-20 01:38:13 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:38:14 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:38:14 | INFO     | LoginPage | Проверка видимости элемента: ('css selector', 'a.ico-logout')
+2026-12-20 01:38:14 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-logout')
+2026-12-20 01:38:14 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-logout')
+2026-12-20 01:38:14 | INFO     | EventListener | Поиск элемента: (css selector, 'div.header-links a.account')
+2026-12-20 01:38:14 | INFO     | EventListener | Элемент найден: (css selector, 'div.header-links a.account')
+2026-12-20 01:38:14 | INFO     | LoginPage | Получен текст 'student2@gmail.com' из элемента: ('css selector', 'div.header-links a.account')
+2026-12-20 01:38:14 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:38:16 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:38:17 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:38:18 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:38:18 | INFO     | tests.test_login | Запуск ложного теста
+2026-12-20 01:38:19 | ERROR    | Conftest | Тест 'test_intentional_failure_for_screenshot' FAILED!!! Скриншот сохранен: C:\Users\Admin\PycharmProjects\PythonProject\QA89_DemoWebShop_Olga\screenshots\test_intentional_failure_for_screenshot_2026-12-20_01-38-18.png
+2026-12-20 01:38:19 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:44:51 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:44:51 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:44:53 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:44:53 | INFO     | MainPage | Клик по элементу: ('xpath', "//h2[@class='product-title']/a[text()='14.1-inch Laptop']/ancestor::div[@class='details']//input[@value='Add to cart']")
+2026-12-20 01:44:53 | INFO     | EventListener | Поиск элемента: (xpath, '//h2[@class='product-title']/a[text()='14.1-inch Laptop']/ancestor::div[@class='details']//input[@value='Add to cart']')
+2026-12-20 01:44:53 | INFO     | EventListener | Элемент найден: (xpath, '//h2[@class='product-title']/a[text()='14.1-inch Laptop']/ancestor::div[@class='details']//input[@value='Add to cart']')
+2026-12-20 01:44:53 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:44:53 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:44:53 | INFO     | MainPage | Проверка видимости элемента: ('css selector', '#bar-notification.success')
+2026-12-20 01:44:53 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-20 01:44:53 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-20 01:44:53 | INFO     | MainPage | Клик по элементу: ('css selector', '#bar-notification span.close')
+2026-12-20 01:44:53 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification span.close')
+2026-12-20 01:44:53 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification span.close')
+2026-12-20 01:44:53 | INFO     | EventListener | Клик по элементу: <span>
+2026-12-20 01:44:53 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:44:53 | INFO     | MainPage | Ожидание скрытия/исчезновения элемента: ('css selector', '#bar-notification.success')
+2026-12-20 01:44:53 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-20 01:44:53 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-20 01:44:54 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-20 01:44:54 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-20 01:44:54 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-20 01:44:54 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-20 01:44:55 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-20 01:44:55 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-20 01:44:55 | INFO     | MainPage | Клик по элементу: ('css selector', 'li#topcartlink a.ico-cart')
+2026-12-20 01:44:55 | INFO     | EventListener | Поиск элемента: (css selector, 'li#topcartlink a.ico-cart')
+2026-12-20 01:44:55 | INFO     | EventListener | Элемент найден: (css selector, 'li#topcartlink a.ico-cart')
+2026-12-20 01:44:55 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:44:55 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:44:55 | INFO     | CartPage | Проверка видимости элемента: ('xpath', "//td[@class='product']/a[text()='14.1-inch Laptop']")
+2026-12-20 01:44:55 | INFO     | EventListener | Поиск элемента: (xpath, '//td[@class='product']/a[text()='14.1-inch Laptop']')
+2026-12-20 01:44:55 | INFO     | EventListener | Элемент найден: (xpath, '//td[@class='product']/a[text()='14.1-inch Laptop']')
+2026-12-20 01:44:55 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:44:57 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:44:58 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:45:03 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:45:03 | INFO     | MainPage | Клик по элементу: ('xpath', "//h2[@class='product-title']/a[text()='14.1-inch Laptop']/ancestor::div[@class='details']//input[@value='Add to cart']")
+2026-12-20 01:45:03 | INFO     | EventListener | Поиск элемента: (xpath, '//h2[@class='product-title']/a[text()='14.1-inch Laptop']/ancestor::div[@class='details']//input[@value='Add to cart']')
+2026-12-20 01:45:03 | INFO     | EventListener | Элемент найден: (xpath, '//h2[@class='product-title']/a[text()='14.1-inch Laptop']/ancestor::div[@class='details']//input[@value='Add to cart']')
+2026-12-20 01:45:03 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:45:03 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:03 | INFO     | MainPage | Проверка видимости элемента: ('css selector', '#bar-notification.success')
+2026-12-20 01:45:03 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-20 01:45:03 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-20 01:45:03 | INFO     | MainPage | Клик по элементу: ('css selector', '#bar-notification span.close')
+2026-12-20 01:45:03 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification span.close')
+2026-12-20 01:45:03 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification span.close')
+2026-12-20 01:45:03 | INFO     | EventListener | Клик по элементу: <span>
+2026-12-20 01:45:03 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:03 | INFO     | MainPage | Ожидание скрытия/исчезновения элемента: ('css selector', '#bar-notification.success')
+2026-12-20 01:45:03 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-20 01:45:03 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-20 01:45:04 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-20 01:45:04 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-20 01:45:04 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-20 01:45:04 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-20 01:45:05 | INFO     | EventListener | Поиск элемента: (css selector, '#bar-notification.success')
+2026-12-20 01:45:05 | INFO     | EventListener | Элемент найден: (css selector, '#bar-notification.success')
+2026-12-20 01:45:05 | INFO     | MainPage | Клик по элементу: ('css selector', 'li#topcartlink a.ico-cart')
+2026-12-20 01:45:05 | INFO     | EventListener | Поиск элемента: (css selector, 'li#topcartlink a.ico-cart')
+2026-12-20 01:45:05 | INFO     | EventListener | Элемент найден: (css selector, 'li#topcartlink a.ico-cart')
+2026-12-20 01:45:05 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:45:05 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:05 | INFO     | CartPage | Проверка видимости элемента: ('xpath', "//td[@class='product']/a[text()='14.1-inch Laptop']")
+2026-12-20 01:45:05 | INFO     | EventListener | Поиск элемента: (xpath, '//td[@class='product']/a[text()='14.1-inch Laptop']')
+2026-12-20 01:45:05 | INFO     | EventListener | Элемент найден: (xpath, '//td[@class='product']/a[text()='14.1-inch Laptop']')
+2026-12-20 01:45:05 | INFO     | CartPage | Клик по элементу: ('xpath', "//td[@class='product']/a[text()='14.1-inch Laptop']/ancestor::tr//input[@name='removefromcart']")
+2026-12-20 01:45:05 | INFO     | EventListener | Поиск элемента: (xpath, '//td[@class='product']/a[text()='14.1-inch Laptop']/ancestor::tr//input[@name='removefromcart']')
+2026-12-20 01:45:05 | INFO     | EventListener | Элемент найден: (xpath, '//td[@class='product']/a[text()='14.1-inch Laptop']/ancestor::tr//input[@name='removefromcart']')
+2026-12-20 01:45:05 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:45:05 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:05 | INFO     | CartPage | Клик по элементу: ('css selector', "input[name='updatecart']")
+2026-12-20 01:45:05 | INFO     | EventListener | Поиск элемента: (css selector, 'input[name='updatecart']')
+2026-12-20 01:45:05 | INFO     | EventListener | Элемент найден: (css selector, 'input[name='updatecart']')
+2026-12-20 01:45:05 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:45:06 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:06 | INFO     | CartPage | Ожидание скрытия/исчезновения элемента: ('xpath', "//td[@class='product']/a[text()='14.1-inch Laptop']")
+2026-12-20 01:45:06 | INFO     | EventListener | Поиск элемента: (xpath, '//td[@class='product']/a[text()='14.1-inch Laptop']')
+2026-12-20 01:45:16 | ERROR    | EventListener | Исключение WebDriver: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[@class='product']/a[text()='14.1-inch Laptop']"}
+  (Session info: chrome=159.0.8154.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff659d4e485]
+	(No symbol) [0x7ff659c4de40]
+	(No symbol) [0x7ff659ae156d]
+	(No symbol) [0x7ff65a33acd1]
+	(No symbol) [0x7ff65a33af2c]
+	(No symbol) [0x7ff65a367017]
+	(No symbol) [0x7ff659b15941]
+	(No symbol) [0x7ff659afa7eb]
+	(No symbol) [0x7ff659afbb33]
+	(No symbol) [0x7ff65a216a3f]
+	(No symbol) [0x7ff65a2372f7]
+	(No symbol) [0x7ff65a22b288]
+	(No symbol) [0x7ff659e73a2e]
+	(No symbol) [0x7ff659c5e1a3]
+	(No symbol) [0x7ff659c58bd4]
+	(No symbol) [0x7ff659c58d5e]
+	(No symbol) [0x7ff659c40eec]
+	(No symbol) [0x7ffce06fdda7]
+	(No symbol) [0x7ffce0e59c6c]
+
+2026-12-20 01:45:16 | INFO     | EventListener | Поиск элемента: (css selector, 'div.order-summary-content')
+2026-12-20 01:45:16 | INFO     | EventListener | Элемент найден: (css selector, 'div.order-summary-content')
+2026-12-20 01:45:16 | INFO     | CartPage | Получен текст 'Your Shopping Cart is empty!' из элемента: ('css selector', 'div.order-summary-content')
+2026-12-20 01:45:16 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:45:18 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:45:19 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:45:21 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:45:21 | INFO     | tests.test_login | Запуск теста авторизации с несуществующим email
+2026-12-20 01:45:21 | INFO     | LoginPage | Клик по элементу: ('css selector', 'a.ico-login')
+2026-12-20 01:45:21 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-login')
+2026-12-20 01:45:21 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-login')
+2026-12-20 01:45:21 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:45:21 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:21 | INFO     | LoginPage | Ввод текста 'stephenthompson@example.com' в поле: ('id', 'Email')
+2026-12-20 01:45:21 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-20 01:45:21 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-20 01:45:21 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:21 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:21 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:21 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:21 | INFO     | LoginPage | Ввод текста 'WrongPassword123!' в поле: ('id', 'Password')
+2026-12-20 01:45:21 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-20 01:45:21 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-20 01:45:21 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:21 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:21 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:21 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:21 | INFO     | LoginPage | Клик по элементу: ('css selector', 'input.login-button')
+2026-12-20 01:45:21 | INFO     | EventListener | Поиск элемента: (css selector, 'input.login-button')
+2026-12-20 01:45:21 | INFO     | EventListener | Элемент найден: (css selector, 'input.login-button')
+2026-12-20 01:45:21 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:45:22 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:22 | INFO     | EventListener | Поиск элемента: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:45:22 | INFO     | EventListener | Элемент найден: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:45:22 | INFO     | LoginPage | Получен текст 'Login was unsuccessful. Please correct the errors and try again.
+No customer account found' из элемента: ('css selector', 'div.validation-summary-errors')
+2026-12-20 01:45:22 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:45:24 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:45:26 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:45:27 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:45:27 | INFO     | tests.test_login | Запуск теста авторизации с неверным паролем для student33@gmail.com
+2026-12-20 01:45:27 | INFO     | LoginPage | Клик по элементу: ('css selector', 'a.ico-login')
+2026-12-20 01:45:27 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-login')
+2026-12-20 01:45:27 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-login')
+2026-12-20 01:45:27 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:45:28 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:28 | INFO     | LoginPage | Ввод текста 'student3300log@gmail.com' в поле: ('id', 'Email')
+2026-12-20 01:45:28 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-20 01:45:28 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-20 01:45:28 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:28 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:28 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:28 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:28 | INFO     | LoginPage | Ввод текста 'WrongPassword123!' в поле: ('id', 'Password')
+2026-12-20 01:45:28 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-20 01:45:28 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-20 01:45:28 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:28 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:28 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:28 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:28 | INFO     | LoginPage | Клик по элементу: ('css selector', 'input.login-button')
+2026-12-20 01:45:28 | INFO     | EventListener | Поиск элемента: (css selector, 'input.login-button')
+2026-12-20 01:45:28 | INFO     | EventListener | Элемент найден: (css selector, 'input.login-button')
+2026-12-20 01:45:28 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:45:28 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:28 | INFO     | EventListener | Поиск элемента: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:45:28 | INFO     | EventListener | Элемент найден: (css selector, 'div.validation-summary-errors')
+2026-12-20 01:45:28 | INFO     | LoginPage | Получен текст 'Login was unsuccessful. Please correct the errors and try again.
+No customer account found' из элемента: ('css selector', 'div.validation-summary-errors')
+2026-12-20 01:45:29 | ERROR    | Conftest | Тест 'test_login_with_wrong_password' FAILED!!! Скриншот сохранен: C:\Users\Admin\PycharmProjects\PythonProject\QA89_DemoWebShop_Olga\screenshots\test_login_with_wrong_password_2026-12-20_01-45-28.png
+2026-12-20 01:45:29 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:45:31 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:45:32 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:45:33 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:45:33 | INFO     | tests.test_login | Запуск позитивного теста авторизации
+2026-12-20 01:45:33 | INFO     | LoginPage | Клик по элементу: ('css selector', 'a.ico-login')
+2026-12-20 01:45:33 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-login')
+2026-12-20 01:45:33 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-login')
+2026-12-20 01:45:33 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:45:34 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:34 | INFO     | LoginPage | Ввод текста 'student2@gmail.com' в поле: ('id', 'Email')
+2026-12-20 01:45:34 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-20 01:45:34 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-20 01:45:34 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:34 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:34 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:34 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:34 | INFO     | LoginPage | Ввод текста 'Q1w2e3r4t5*' в поле: ('id', 'Password')
+2026-12-20 01:45:34 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-20 01:45:34 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-20 01:45:34 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:34 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:34 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:34 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:34 | INFO     | LoginPage | Клик по элементу: ('css selector', 'input.login-button')
+2026-12-20 01:45:34 | INFO     | EventListener | Поиск элемента: (css selector, 'input.login-button')
+2026-12-20 01:45:34 | INFO     | EventListener | Элемент найден: (css selector, 'input.login-button')
+2026-12-20 01:45:34 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:45:34 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:34 | INFO     | LoginPage | Проверка видимости элемента: ('css selector', 'a.ico-logout')
+2026-12-20 01:45:34 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-logout')
+2026-12-20 01:45:36 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-logout')
+2026-12-20 01:45:36 | INFO     | EventListener | Поиск элемента: (css selector, 'div.header-links a.account')
+2026-12-20 01:45:36 | INFO     | EventListener | Элемент найден: (css selector, 'div.header-links a.account')
+2026-12-20 01:45:36 | INFO     | LoginPage | Получен текст 'student2@gmail.com' из элемента: ('css selector', 'div.header-links a.account')
+2026-12-20 01:45:36 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:45:38 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:45:39 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:45:40 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:45:40 | INFO     | tests.test_login | Запуск ложного теста
+2026-12-20 01:45:40 | ERROR    | Conftest | Тест 'test_intentional_failure_for_screenshot' FAILED!!! Скриншот сохранен: C:\Users\Admin\PycharmProjects\PythonProject\QA89_DemoWebShop_Olga\screenshots\test_intentional_failure_for_screenshot_2026-12-20_01-45-40.png
+2026-12-20 01:45:40 | INFO     | Conftest | === Закрытие браузера после теста ===
+2026-12-20 01:45:44 | INFO     | Conftest | === Инициализация браузера для нового теста ===
+2026-12-20 01:45:45 | INFO     | EventListener | Переход на страницу: https://demowebshop.tricentis.com/
+2026-12-20 01:45:47 | INFO     | EventListener | Страница загружена: https://demowebshop.tricentis.com/
+2026-12-20 01:45:47 | INFO     | RegistrationPage | Клик по элементу: ('css selector', 'a.ico-register')
+2026-12-20 01:45:47 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-register')
+2026-12-20 01:45:47 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-register')
+2026-12-20 01:45:47 | INFO     | EventListener | Клик по элементу: <a>
+2026-12-20 01:45:47 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:47 | INFO     | RegistrationPage | Клик по элементу: ('id', 'gender-female')
+2026-12-20 01:45:47 | INFO     | EventListener | Поиск элемента: (id, 'gender-female')
+2026-12-20 01:45:47 | INFO     | EventListener | Элемент найден: (id, 'gender-female')
+2026-12-20 01:45:47 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:45:47 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:47 | INFO     | RegistrationPage | Ввод текста 'Stephen' в поле: ('id', 'FirstName')
+2026-12-20 01:45:47 | INFO     | EventListener | Поиск элемента: (id, 'FirstName')
+2026-12-20 01:45:47 | INFO     | EventListener | Элемент найден: (id, 'FirstName')
+2026-12-20 01:45:47 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:47 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:47 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:47 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:47 | INFO     | RegistrationPage | Ввод текста 'Turner' в поле: ('id', 'LastName')
+2026-12-20 01:45:47 | INFO     | EventListener | Поиск элемента: (id, 'LastName')
+2026-12-20 01:45:47 | INFO     | EventListener | Элемент найден: (id, 'LastName')
+2026-12-20 01:45:47 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:47 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:47 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:47 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:47 | INFO     | RegistrationPage | Ввод текста 'michael09@example.org' в поле: ('id', 'Email')
+2026-12-20 01:45:47 | INFO     | EventListener | Поиск элемента: (id, 'Email')
+2026-12-20 01:45:47 | INFO     | EventListener | Элемент найден: (id, 'Email')
+2026-12-20 01:45:47 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:47 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:47 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:48 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:48 | INFO     | RegistrationPage | Ввод текста 'Password123!' в поле: ('id', 'Password')
+2026-12-20 01:45:48 | INFO     | EventListener | Поиск элемента: (id, 'Password')
+2026-12-20 01:45:48 | INFO     | EventListener | Элемент найден: (id, 'Password')
+2026-12-20 01:45:48 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:48 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:48 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:48 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:48 | INFO     | RegistrationPage | Ввод текста 'Password123!' в поле: ('id', 'ConfirmPassword')
+2026-12-20 01:45:48 | INFO     | EventListener | Поиск элемента: (id, 'ConfirmPassword')
+2026-12-20 01:45:48 | INFO     | EventListener | Элемент найден: (id, 'ConfirmPassword')
+2026-12-20 01:45:48 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:48 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:48 | INFO     | EventListener | Ввод/очистка значения в поле <input>
+2026-12-20 01:45:48 | INFO     | EventListener | Значение в поле изменено
+2026-12-20 01:45:48 | INFO     | RegistrationPage | Клик по элементу: ('id', 'register-button')
+2026-12-20 01:45:48 | INFO     | EventListener | Поиск элемента: (id, 'register-button')
+2026-12-20 01:45:48 | INFO     | EventListener | Элемент найден: (id, 'register-button')
+2026-12-20 01:45:48 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:45:49 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:49 | INFO     | EventListener | Поиск элемента: (css selector, 'div.result')
+2026-12-20 01:45:49 | INFO     | EventListener | Элемент найден: (css selector, 'div.result')
+2026-12-20 01:45:49 | INFO     | RegistrationPage | Получен текст 'Your registration completed' из элемента: ('css selector', 'div.result')
+2026-12-20 01:45:49 | INFO     | RegistrationPage | Клик по элементу: ('css selector', 'input.register-continue-button')
+2026-12-20 01:45:49 | INFO     | EventListener | Поиск элемента: (css selector, 'input.register-continue-button')
+2026-12-20 01:45:49 | INFO     | EventListener | Элемент найден: (css selector, 'input.register-continue-button')
+2026-12-20 01:45:49 | INFO     | EventListener | Клик по элементу: <input>
+2026-12-20 01:45:49 | INFO     | EventListener | Клик выполнен успешно
+2026-12-20 01:45:49 | INFO     | RegistrationPage | Проверка видимости элемента: ('css selector', 'a.ico-logout')
+2026-12-20 01:45:49 | INFO     | EventListener | Поиск элемента: (css selector, 'a.ico-logout')
+2026-12-20 01:45:49 | INFO     | EventListener | Элемент найден: (css selector, 'a.ico-logout')
+2026-12-20 01:45:49 | INFO     | EventListener | Поиск элемента: (css selector, 'div.header-links a.account')
+2026-12-20 01:45:49 | INFO     | EventListener | Элемент найден: (css selector, 'div.header-links a.account')
+2026-12-20 01:45:49 | INFO     | RegistrationPage | Получен текст 'michael09@example.org' из элемента: ('css selector', 'div.header-links a.account')
+2026-12-20 01:45:49 | INFO     | Conftest | === Закрытие браузера после теста ===

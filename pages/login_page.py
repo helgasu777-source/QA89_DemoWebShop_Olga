@@ -8,6 +8,8 @@ class LoginPage(BasePage):
     LOGIN_BUTTON = (By.CSS_SELECTOR, "input.login-button")
     LOGOUT_LINK = (By.CSS_SELECTOR, "a.ico-logout")
     ACCOUNT_EMAIL_LINK = (By.CSS_SELECTOR, "div.header-links a.account")
+    # новый локатор для теста с ошибкой авторизации
+    ERROR_MESSAGE = (By.CSS_SELECTOR, "div.validation-summary-errors")
 
     def open_login_page(self):
         self.click(self.LOGIN_LINK)
@@ -23,3 +25,8 @@ class LoginPage(BasePage):
 
     def get_logged_in_email(self):
         return self.get_text(self.ACCOUNT_EMAIL_LINK)
+
+    # новый метод для получения текста ошибки при логине существующего пользователя student33@gmail.com
+
+    def get_error_message(self):
+        return self.get_text(self.ERROR_MESSAGE)

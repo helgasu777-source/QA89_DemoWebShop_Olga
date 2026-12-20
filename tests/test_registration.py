@@ -17,9 +17,9 @@ def test_positive_registration(driver):
     # 1. Проверка сообщения об успешной регистрации нового пользователя
     assert "Your registration completed" in reg_page.get_registration_result_text()
 
-    # 2. Нажимаем кнопку Continue
+    # 2. Нажатие на кнопку Continue
     reg_page.click_continue()
 
-    # 3. Проверка автоматической авторизацию: отображение Log out и email в шапке
+    # 3. Проверка автоматической авторизации: отображение Log out и email в шапке
     assert reg_page.is_logout_displayed(), "Кнопка Log out не отображается после регистрации"
     assert reg_page.get_logged_in_email() == email, "В шапке отображается неверный email пользователя"

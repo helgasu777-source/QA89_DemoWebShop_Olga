@@ -7,7 +7,7 @@ PRODUCT_NAME = "14.1-inch Laptop"
 
 @pytest.fixture
 def cart_with_laptop(driver):
-    #""""Предусловие: товар должен находиться в корзине перед удалением."""
+    # Предусловие: товар должен находиться в корзине перед удалением.
     main_page = MainPage(driver)
     main_page.add_laptop_to_cart()
     main_page.open_cart()
